@@ -1,1 +1,2 @@
-# Repositorio CREADO especificamente para pruebas y con base en el curso de Github
+# My first README
+Repository created for me, especifically for practicing in the use of github
